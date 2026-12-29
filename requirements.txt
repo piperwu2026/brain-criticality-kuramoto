@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+tqdm
+# Optional, for GPU runs (--cuda): cupy-cuda12x  (match your CUDA version)
+# Optional, for tests: pytest

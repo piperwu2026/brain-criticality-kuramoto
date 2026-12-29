@@ -1,0 +1,14 @@
+# Course simulator: not redistributed with this repo (see src/simulator.py)
+src/kuramoto_course.py
+
+# Connectome data: not distributed with this repo (see data/README.md)
+data/*.npy
+*.npy
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+results/subject_dfa_scores.csv
+results/summary.json
+results/figures/dfa_comparison.png
