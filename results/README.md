@@ -7,9 +7,9 @@ record of the exploratory stage, **not** as final results.
 ## The two runs
 
 | Figure | What it shows | Result |
-|---|---|---|
-| `figures/dfa_comparison_preliminary.png` | Mean DFA exponent per subject, AD vs. HC | AD ≈ 0.017, HC ≈ 0.017, t-test *p* = 0.7279 |
-| `figures/dfa_comparison_k25.png` | A second run (file name suggests *K* ≈ 25) | α ≈ 0.215 in both groups, *p* = 0.7509 |
+| --- | --- | --- |
+| <img src="dfa_comparison_preliminary.png" width="320" alt="Preliminary DFA comparison"> | Mean DFA exponent per subject, AD vs. HC | AD ≈ 0.017, HC ≈ 0.017, t-test *p* = 0.7279 |
+| <img src="dfa_comparison_k25.png" width="320" alt="K25 DFA comparison"> | A second run (file name suggests *K* ≈ 25) | α ≈ 0.215 in both groups, *p* = 0.7509 |
 
 A single-subject check confirmed the simulation itself runs as intended:
 600 s at 250 Hz on a 96-node connectome produced a 96 × 150 001 activity
